@@ -1,0 +1,10 @@
+def leer():
+    print("estoy leyendo")
+def escribir():
+    print("estoy escribiendo")
+def corregir():
+    print("estoy corregiendo")
+def colorear():
+    print("estoy coloreando")
+def borrar():
+    print("estoy borrando")
